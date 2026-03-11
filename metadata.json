@@ -1,0 +1,7 @@
+{
+  "name": "Sora Resto Lounge",
+  "description": "Premium Asian restaurant lounge in Douala, Cameroon, combining fine dining with vibrant nightlife.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
